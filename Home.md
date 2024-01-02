@@ -8,7 +8,7 @@ trac-admin my-trac initenv
 git submodule add https://github.com/hilbix/tracmarkdownmacro.git
 ( cd tracmarkdownmacro && python3 setup.py bdist_egg )
 
-ln -s tracmarkdownmacro/dist/*.egg my-trac/plugins/
+ln -s --relative tracmarkdownmacro/dist/*.egg my-trac/plugins/
 ```
 
 in `my-trac/conf/trac.ini` add:
